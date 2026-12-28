@@ -218,6 +218,6 @@ class FntGenerator:
 if __name__ == '__main__':
     fnt_config = FntConfig()
     full_path = os.path.abspath('.')
-    cur_path = full_path.split('/')[-1]
+    cur_path = os.path.basename(full_path)
     fnt_generator = FntGenerator(cur_path)
     fnt_generator.gen_fnt()
